@@ -287,6 +287,20 @@
         .logo:hover {
             transform: rotate(15deg);
         }
+
+        /* Hilangkan ikon bawaan browser (Chrome, Edge, Safari) */
+        input[type="password"]::-ms-reveal,
+        input[type="password"]::-ms-clear {
+            display: none;
+        }
+
+        input[type="password"]::-webkit-credentials-auto-fill-button,
+        input[type="password"]::-webkit-clear-button,
+        input[type="password"]::-webkit-inner-spin-button,
+        input[type="password"]::-webkit-outer-spin-button {
+            display: none;
+            appearance: none;
+        }
     </style>
 </head>
 
